@@ -1,0 +1,65 @@
+{
+  "topics": [
+    {
+      "id": "regulamin",
+      "name": "Regulamin szkoły",
+      "keywords": ["regulamin", "zasady", "przepisy", "obowiązki", "wymagania", "zasady bezpieczeństwa", "godziny", "godzinach", "dostępność", "dostępne", "dostępności", "otwarte", "czynne"],
+      "documentNames": ["regulamin"]
+    },
+    {
+      "id": "informacje",
+      "name": "Informacje o szkole",
+      "keywords": ["informacje", "szkoła", "uczelnia", "o szkole", "historia", "profil", "co to", "czym jest", "kim jesteśmy", "o nas", "misja", "wizja", "charakterystyka", "opis szkoły"],
+      "documentNames": ["informacje"]
+    },
+    {
+      "id": "kierunki",
+      "name": "Kierunki i przedmioty",
+      "keywords": ["kierunek", "kierunki", "przedmiot", "przedmioty", "informatyka", "matematyka", "fizyka", "chemia", "język", "jezyk"],
+      "documentNames": ["kierunki"]
+    },
+    {
+      "id": "terminy",
+      "name": "Terminy i rekrutacja",
+      "keywords": ["termin", "terminy", "rekrutacja", "składanie", "papierów", "zapisy", "nabór", "deadline"],
+      "documentNames": ["terminy"]
+    },
+    {
+      "id": "lokalizacja",
+      "name": "Lokalizacja i mapy",
+      "keywords": ["sala", "sali", "sale", "salę", "salą", "gdzie", "jak trafić", "jak dojść", "jak dojsc", "jak dotrzeć", "jak dotrzec", "lokalizacja", "piętro", "pietro", "piętrze", "pietrze", "parter", "parterze", "parteru", "mapa", "mapę", "mapy", "rozmieszczenie", "znajduje się", "znajduje sie", "znajduje", "znajdują się", "znajduja sie", "miejsce", "pomieszczenie", "pomieszczenia", "pokój", "pokoj", "pokoju", "pokoje", "wejście", "wejscie", "wejścia", "wejscia", "schody", "korytarz", "korytarze"],
+      "documentNames": ["rozmieszczenie", "mapy"]
+    },
+    {
+      "id": "zajecia",
+      "name": "Zajęcia pozalekcyjne",
+      "keywords": ["zajęcia", "zajecia", "zajęć", "zajec", "koło", "kolo", "kółko", "kolko", "sport", "sportowe", "artystyczne", "chór", "chor", "teatr", "robotyka", "debat", "pomoc w nauce", "czytelnia", "spotkania", "warsztaty"],
+      "documentNames": ["zajecia"]
+    },
+    {
+      "id": "kontakty",
+      "name": "Kontakty i dane kontaktowe",
+      "keywords": ["kontakt", "telefon", "telefonu", "numer", "numery", "email", "adres", "sekretariat", "recepcja", "dyrekcja", "dyrektor", "pedagog", "psycholog", "pomoc psychologiczna", "gdzie zadzwonić", "jak się skontaktować", "numer telefonu", "telefon do", "dzwonić", "zadzwonić"],
+      "documentNames": ["kontakty"]
+    },
+    {
+      "id": "wydarzenia",
+      "name": "Wydarzenia i imprezy szkolne",
+      "keywords": ["wydarzenie", "wydarzenia", "impreza", "imprezy", "festiwal", "konkurs", "olimpiada", "bal", "jasełka", "dzień otwarty", "targi", "koncert", "wystawa", "wieczór poetycki"],
+      "documentNames": ["wydarzenia"]
+    },
+    {
+      "id": "biblioteka",
+      "name": "Biblioteka i czytelnia",
+      "keywords": ["biblioteka", "książka", "ksiazka", "książki", "ksiazki", "wypożyczenie", "wypozyczenie", "wypożyczyć", "wypozyczyc", "czytelnia", "bibliotekarz", "katalog", "ebook", "e-book", "zbior", "zbiory"],
+      "documentNames": ["biblioteka"]
+    },
+    {
+      "id": "zywienie",
+      "name": "Stołówka i żywienie",
+      "keywords": ["stołówka", "stolowka", "obiad", "obiady", "jedzenie", "menu", "cena", "ceny", "zupa", "kanapka", "kanapki", "śniadanie", "sniadanie", "przekąska", "przekaski", "dieta", "wegetariańskie", "wegetarianskie", "bezglutenowe", "żywienie", "zywienie"],
+      "documentNames": ["zywienie"]
+    }
+  ],
+  "defaultTopic": "informacje"
+}

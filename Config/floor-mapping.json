@@ -1,0 +1,28 @@
+{
+  "courseToFloor": {
+    "informatyka": 1,
+    "informatyczn": 1,
+    "matematyka": 2,
+    "matematyczn": 2,
+    "fizyka": 3,
+    "fizyczn": 3,
+    "chemia": 4,
+    "chemiczn": 4,
+    "język": 5,
+    "jezyk": 5,
+    "językowe": 5,
+    "jezykowe": 5
+  },
+  "floorPatterns": {
+    "0": ["parter", "parterze", "parteru"],
+    "1": ["1. piętro", "1 piętro", "piętro 1", "piętrze 1", "pietro 1", "pietrze 1", "mapa:1", "mapa 1"],
+    "2": ["2. piętro", "2 piętro", "piętro 2", "piętrze 2", "pietro 2", "pietrze 2", "mapa:2", "mapa 2"],
+    "3": ["3. piętro", "3 piętro", "piętro 3", "piętrze 3", "pietro 3", "pietrze 3", "mapa:3", "mapa 3"],
+    "4": ["4. piętro", "4 piętro", "piętro 4", "piętrze 4", "pietro 4", "pietrze 4", "mapa:4", "mapa 4"],
+    "5": ["5. piętro", "5 piętro", "piętro 5", "piętrze 5", "pietro 5", "pietrze 5", "mapa:5", "mapa 5"]
+  },
+  "roomNumberRange": {
+    "min": 100,
+    "max": 599
+  }
+}

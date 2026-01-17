@@ -1,0 +1,9 @@
+KIERUNKI NAUCZANIA W WYMYŚLONEJ SZKOLE
+
+1. Informatyka - sale 101, 102, 103 (pierwsze piętro)
+2. Matematyka - sale 201, 202 (drugie piętro)
+3. Fizyka - sale 301, 302 (trzecie piętro)
+4. Chemia - sale 401, 402 (czwarte piętro)
+5. Języki obce - sale 501, 502 (piąte piętro)
+
+Każdy kierunek ma dedykowane laboratoria na odpowiednich piętrach.

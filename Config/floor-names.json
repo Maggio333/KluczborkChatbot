@@ -1,0 +1,11 @@
+{
+  "floorNames": {
+    "0": "parter",
+    "1": "pierwszym piętrze",
+    "2": "drugim piętrze",
+    "3": "trzecim piętrze",
+    "4": "czwartym piętrze",
+    "5": "piątym piętrze"
+  },
+  "defaultFloorName": "szkole"
+}

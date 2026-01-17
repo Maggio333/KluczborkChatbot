@@ -1,0 +1,10 @@
+OPISY DOSTĘPNYCH MAP
+
+<mapa:0> - Plan parteru: główne wejście, recepcja, sekretariat, biblioteka, aula
+<mapa:1> - Plan pierwszego piętra: sale informatyczne (101-103), toalety po prawej od schodów
+<mapa:2> - Plan drugiego piętra: sale matematyczne (201-202), pokój nauczycielski na końcu korytarza
+<mapa:3> - Plan trzeciego piętra: sale fizyczne (301-302), laboratoria po lewej stronie
+<mapa:4> - Plan czwartego piętra: sale chemiczne (401-402), magazyn przy schodach
+<mapa:5> - Plan piątego piętra: sale językowe (501-502), czytelnia na końcu
+
+Każda mapa pokazuje dokładne rozmieszczenie pomieszczeń, schodów i toalet na danym piętrze.

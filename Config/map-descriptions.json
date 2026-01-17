@@ -1,0 +1,28 @@
+{
+  "maps": [
+    {
+      "number": 0,
+      "description": "parter (recepcja, sekretariat, biblioteka, aula)"
+    },
+    {
+      "number": 1,
+      "description": "pierwsze piętro (sale informatyczne 101-103)"
+    },
+    {
+      "number": 2,
+      "description": "drugie piętro (sale matematyczne 201-202)"
+    },
+    {
+      "number": 3,
+      "description": "trzecie piętro (sale fizyczne 301-302)"
+    },
+    {
+      "number": 4,
+      "description": "czwarte piętro (sale chemiczne 401-402)"
+    },
+    {
+      "number": 5,
+      "description": "piąte piętro (sale językowe 501-502)"
+    }
+  ]
+}

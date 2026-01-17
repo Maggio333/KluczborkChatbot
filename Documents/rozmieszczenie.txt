@@ -1,0 +1,53 @@
+ROZMIESZCZENIE POMIESZCZEŃ W WYMYŚLONEJ SZKOLE
+
+PARTER (mapa:0):
+- Główne wejście znajduje się od strony ulicy, na wprost od wejścia jest recepcja
+- Recepcja jest na wprost od głównego wejścia, po prawej stronie od recepcji jest sekretariat
+- Sekretariat znajduje się po prawej stronie od recepcji, obok sekretariatu jest biblioteka
+- Biblioteka jest obok sekretariatu, na końcu korytarza po lewej stronie od recepcji jest aula główna
+- Aula główna znajduje się na końcu korytarza po lewej stronie od recepcji
+- Schody na wyższe piętra znajdują się na końcu korytarza, po prawej stronie od auli
+
+PIERWSZE PIĘTRO (mapa:1):
+- Schody prowadzą na wprost, po wyjściu ze schodów idź prosto korytarzem
+- Sale informatyczne 101, 102, 103 znajdują się po lewej stronie korytarza, w kolejności od schodów: 101, 102, 103
+- Sala 101 jest najbliżej schodów, sala 103 jest najdalej od schodów
+- Toalety znajdują się po prawej stronie od schodów, na końcu korytarza po prawej stronie
+- Schody na drugie piętro są na końcu korytarza, po lewej stronie
+
+DRUGIE PIĘTRO (mapa:2):
+- Schody prowadzą na wprost, po wyjściu ze schodów idź prosto korytarzem
+- Sale matematyczne 201, 202 znajdują się po prawej stronie korytarza, w kolejności od schodów: 201, 202
+- Sala 201 jest bliżej schodów, sala 202 jest dalej od schodów
+- Pokój nauczycielski znajduje się na końcu korytarza, po lewej stronie
+- Toalety są po prawej stronie, w połowie korytarza
+- Schody na trzecie piętro są na końcu korytarza, po prawej stronie
+
+TRZECIE PIĘTRO (mapa:3):
+- Schody prowadzą na wprost, po wyjściu ze schodów idź prosto korytarzem
+- Sale fizyczne 301, 302 znajdują się po lewej stronie korytarza, w kolejności od schodów: 301, 302
+- Sala 301 jest bliżej schodów, sala 302 jest dalej od schodów
+- Laboratoria fizyczne znajdują się po lewej stronie, za salą 302
+- Toalety są po prawej stronie, na początku korytarza zaraz po schodach
+- Schody na czwarte piętro są na końcu korytarza, po lewej stronie
+
+CZWARTE PIĘTRO (mapa:4):
+- Schody prowadzą na wprost, po wyjściu ze schodów idź prosto korytarzem
+- Sale chemiczne 401, 402 znajdują się po prawej stronie korytarza, w kolejności od schodów: 401, 402
+- Sala 401 jest bliżej schodów, sala 402 jest dalej od schodów
+- Magazyn chemiczny znajduje się przy schodach, po lewej stronie zaraz po wyjściu ze schodów
+- Toalety są po lewej stronie, w połowie korytarza
+- Schody na piąte piętro są na końcu korytarza, po prawej stronie
+
+PIĄTE PIĘTRO (mapa:5):
+- Schody prowadzą na wprost, po wyjściu ze schodów idź prosto korytarzem
+- Sale językowe 501, 502 znajdują się po lewej stronie korytarza, w kolejności od schodów: 501, 502
+- Sala 501 jest bliżej schodów, sala 502 jest dalej od schodów
+- Czytelnia znajduje się na końcu korytarza, po prawej stronie
+- Toalety są po prawej stronie, w połowie korytarza
+
+OGÓLNE ZASADY NAWIGACJI:
+- Wszystkie schody znajdują się w tym samym miejscu na każdym piętrze (na końcu korytarza)
+- Numery sal: pierwsza cyfra oznacza piętro (1=parter, 2=pierwsze piętro, itd.), pozostałe cyfry to numer sali
+- Toalety są zawsze po prawej stronie od głównych schodów (z wyjątkiem trzeciego piętra, gdzie są na początku)
+- Korytarze są proste, bez zakrętów, wszystkie pomieszczenia są dostępne z głównego korytarza

@@ -1,0 +1,11 @@
+OGÓLNE INFORMACJE O WYMYŚLONEJ SZKOLE
+
+Wymyślona Szkoła to nowoczesna placówka edukacyjna z 5 piętrami.
+- Parter: recepcja, sekretariat, biblioteka, aula główna
+- Piętro 1: sale informatyczne, toalety
+- Piętro 2: sale matematyczne, pokój nauczycielski
+- Piętro 3: sale fizyczne, laboratoria
+- Piętro 4: sale chemiczne, magazyn
+- Piętro 5: sale językowe, czytelnia
+
+Główne wejście znajduje się od strony ulicy, z bezpośrednim dostępem do recepcji.
